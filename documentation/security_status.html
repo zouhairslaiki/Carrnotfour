@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔒 Security Status - CarrNotFour</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: #667eea;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+        }
+
+        .status-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .status-card {
+            background: #f8fafc;
+            border-radius: 12px;
+            padding: 20px;
+            border-left: 5px solid #22c55e;
+        }
+
+        .status-card.warning {
+            border-left-color: #f59e0b;
+        }
+
+        .status-card h3 {
+            color: #333;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .status-card p {
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        .check-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .check-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .check-list li:last-child {
+            border-bottom: none;
+        }
+
+        .check-list li::before {
+            content: "✅ ";
+            margin-right: 8px;
+        }
+
+        .info-box {
+            background: #dbeafe;
+            border-left: 4px solid #3b82f6;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .info-box h3 {
+            color: #1e40af;
+            margin-bottom: 10px;
+        }
+
+        .info-box ul {
+            margin-left: 20px;
+            color: #1e40af;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s;
+            margin: 10px 5px;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+        }
+
+        .code-block {
+            background: #1e293b;
+            color: #e2e8f0;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+        }
+
+        .security-score {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .security-score .score {
+            font-size: 4rem;
+            font-weight: bold;
+            color: #22c55e;
+        }
+
+        .security-score .label {
+            font-size: 1.5rem;
+            color: #64748b;
+        }
+
+        .actions {
+            text-align: center;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🔒 Security Status Dashboard</h1>
+    
+    <div class="security-score">
+        <div class="score">⭐⭐⭐⭐⭐</div>
+        <div class="label">Security Level: EXCELLENT</div>
+    </div>
+
+    <div class="info-box">
+        <h3>✅ Security Implementation Complete</h3>
+        <p>All major security features have been successfully implemented in your CarrNotFour e-commerce system.</p>
+    </div>
+
+    <div class="status-grid">
+        <div class="status-card">
+            <h3>🔐 Password Security</h3>
+            <ul class="check-list">
+                <li>BCrypt password hashing</li>
+                <li>Automatic password migration</li>
+                <li>8+ character requirement</li>
+                <li>Secure password updates</li>
+            </ul>
+        </div>
+
+        <div class="status-card">
+            <h3>🛡️ CSRF Protection</h3>
+            <ul class="check-list">
+                <li>All forms protected</li>
+                <li>Token generation</li>
+                <li>Token verification</li>
+                <li>Session-based tokens</li>
+            </ul>
+        </div>
+
+        <div class="status-card">
+            <h3>⏱️ Rate Limiting</h3>
+            <ul class="check-list">
+                <li>5 attempts max</li>
+                <li>15-minute lockout</li>
+                <li>Per-user tracking</li>
+                <li>Automatic cooldown</li>
+            </ul>
+        </div>
+
+        <div class="status-card">
+            <h3>🧹 Input Sanitization</h3>
+            <ul class="check-list">
+                <li>XSS prevention</li>
+                <li>HTML encoding</li>
+                <li>Email validation</li>
+                <li>Trim & stripslashes</li>
+            </ul>
+        </div>
+
+        <div class="status-card">
+            <h3>📋 Security Headers</h3>
+            <ul class="check-list">
+                <li>X-Frame-Options</li>
+                <li>X-XSS-Protection</li>
+                <li>X-Content-Type-Options</li>
+                <li>Content-Security-Policy</li>
+            </ul>
+        </div>
+
+        <div class="status-card">
+            <h3>🔑 Session Security</h3>
+            <ul class="check-list">
+                <li>HTTP-only cookies</li>
+                <li>SameSite: Strict</li>
+                <li>Session regeneration</li>
+                <li>30-min timeout</li>
+            </ul>
+        </div>
+
+        <div class="status-card">
+            <h3>📝 Security Logging</h3>
+            <ul class="check-list">
+                <li>Login tracking</li>
+                <li>Failed attempts</li>
+                <li>Password changes</li>
+                <li>Rate limit violations</li>
+            </ul>
+        </div>
+
+        <div class="status-card warning">
+            <h3>⚠️ Recommendations</h3>
+            <ul class="check-list">
+                <li style="color: #f59e0b;">Enable HTTPS in production</li>
+                <li style="color: #f59e0b;">Regular log reviews</li>
+                <li style="color: #f59e0b;">Backup database regularly</li>
+                <li style="color: #f59e0b;">Keep PHP updated</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="info-box">
+        <h3>🧪 Test Your Security</h3>
+        <p><strong>Try these tests to verify security is working:</strong></p>
+        <ul>
+            <li><strong>Password Hashing:</strong> Register a new account → Check database for hashed password</li>
+            <li><strong>CSRF Protection:</strong> Remove CSRF token from form → Submit should fail</li>
+            <li><strong>Rate Limiting:</strong> Try wrong password 5 times → Should get locked out</li>
+            <li><strong>Input Sanitization:</strong> Try entering <code>&lt;script&gt;alert('test')&lt;/script&gt;</code> → Should be encoded</li>
+        </ul>
+    </div>
+
+    <div class="info-box" style="background: #fef3c7; border-left-color: #f59e0b;">
+        <h3>📊 Check Security Logs</h3>
+        <p>View security events by checking the log file:</p>
+        <div class="code-block">
+            C:\xampp\htdocs\projet\Carrnotfour\code\security_log.txt
+        </div>
+        <p>Log includes: Login attempts, password changes, rate limit violations, and errors.</p>
+    </div>
+
+    <div class="info-box" style="background: #dcfce7; border-left-color: #22c55e;">
+        <h3>✨ What's Protected Now</h3>
+        <ul>
+            <li><strong>User Accounts:</strong> Passwords hashed, CSRF protected registration/login</li>
+            <li><strong>Admin Accounts:</strong> Secure admin authentication with password hashing</li>
+            <li><strong>Profile Updates:</strong> CSRF protected, secure password changes</li>
+            <li><strong>Email Verification:</strong> CSRF protected verification codes</li>
+            <li><strong>All Forms:</strong> Input sanitization on all user inputs</li>
+            <li><strong>Sessions:</strong> Secure cookie settings, automatic regeneration</li>
+        </ul>
+    </div>
+
+    <div class="actions">
+        <a href="Carrnotfour/code/login.php" class="btn">🔐 Test Login</a>
+        <a href="Carrnotfour/code/sign-up.php" class="btn">✨ Test Registration</a>
+        <a href="SECURITY_GUIDE.md" class="btn">📖 Read Full Guide</a>
+    </div>
+
+    <div style="text-align: center; margin-top: 40px; color: #64748b;">
+        <p><strong>Last Updated:</strong> January 15, 2026</p>
+        <p><strong>Security Version:</strong> 2.0</p>
+        <p><strong>Status:</strong> <span style="color: #22c55e; font-weight: bold;">✅ SECURE</span></p>
+    </div>
+</div>
+
+</body>
+</html>
